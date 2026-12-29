@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="docs/images/banner.jpg" alt="GizmoBackup: simple Linux data protection" width="100%">
-  <img src="docs/images/banner-windows.jpg" alt="GizmoBackup: simple Windows data protection" width="100%">
+  <img src="docs/images/header.png" alt="GizmoBackup: simple data protection" width="100%">
 </p>
 
 <p align="center">
