@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/dtylerb/gizmobackup/releases/latest"><img src="https://img.shields.io/github/v/release/dtylerb/gizmobackup?label=latest%20release" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-Linux%20Mint%2021%20%7C%2022-87CF3E" alt="Linux Mint 21 and 22">
+  <img src="https://img.shields.io/badge/platform-Linux%20Mint%2021%20%7C%2022%20%7C%2027-87CF3E" alt="Linux Mint 21, 22 and 27">
   <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4" alt="Windows 10 and 11">
 </p>
 
@@ -66,7 +66,7 @@ Good to know on Windows:
 
 ## Install on Linux
 
-**You need:** Linux Mint 21 or 22 (other recent Debian or Ubuntu based systems should work), 64-bit x86, Python 3.10 or later and glibc 2.34 or later.
+**You need:** Linux Mint 21, 22 or 27 (other recent Debian or Ubuntu based systems should work), 64-bit x86, Python 3.10 or later and glibc 2.34 or later.
 
 Download the `.deb` from the [latest release](https://github.com/dtylerb/gizmobackup/releases/latest), then either open it with your software installer or run this in the folder you saved it to:
 
